@@ -1,0 +1,4 @@
+groq
+streamlit
+youtube-transcript-api
+python-dotenv
